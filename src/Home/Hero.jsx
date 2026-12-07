@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, PlayCircle, BookOpen, ChevronDown } from 'lucide-react';
@@ -16,7 +16,7 @@ const slidesData = [
     title: "Window Nets and ",
     highlight: "Doors",
     desc: "We provide premium quality mosquito net solutions for windows, doors, balconies, and open spaces that keep insects out while allowing fresh air and natural light inside.",
-    bgImage: "/Hero/1.png"
+    bgImage: "/Hero/3.png"
   },
   {
     id: 2,
@@ -32,7 +32,7 @@ const slidesData = [
     title: "UPVC",
     highlight: "Systems",
     desc: "We supply and install premium UPVC doors and windows designed for durability, thermal insulation, weather resistance, and modern architectural elegance.",
-    bgImage: "/Hero/3.png"
+    bgImage: "/Hero/1.png"
   },
   {
     id: 4,
@@ -63,15 +63,23 @@ const Hero = () => {
         }}
         className="w-full h-full"
       >
-        {slidesData.map((slide) => (
+        {slidesData.map((slide, index) => (
           <SwiperSlide key={slide.id}>
             <div className="relative w-full h-full flex items-center">
               <motion.div
-                className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-                style={{ backgroundImage: `url('${slide.bgImage}')` }}
+                className="absolute inset-0 h-full w-full"
                 animate={{ scale: [1.04, 1.12, 1.04], opacity: [0.95, 1, 0.95] }}
                 transition={{ duration: 12, repeat: Infinity, ease: 'easeInOut' }}
-              />
+              >
+                <img
+                  src={slide.bgImage}
+                  alt=""
+                  aria-hidden="true"
+                  loading={index === 0 ? "eager" : "lazy"}
+                  fetchPriority={index === 0 ? "high" : "low"}
+                  className="h-full w-full object-cover object-center"
+                />
+              </motion.div>
 
               <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent"></div>
 

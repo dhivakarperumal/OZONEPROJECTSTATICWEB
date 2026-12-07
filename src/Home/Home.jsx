@@ -1,5 +1,4 @@
-import React, { useEffect, useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import Hero from './Hero'
 import HomeAbout from './HomeAbout'
 import HomeProducts from './HomeProducts'
@@ -49,16 +48,6 @@ const RevealSection = ({ children, direction = "up", delay = 0, className = "", 
 };
 
 const Home = () => {
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      setLoading(false);
-    }, 900);
-
-    return () => clearTimeout(timer);
-  }, []);
-
   return (
     <motion.div
       initial={{
@@ -93,27 +82,6 @@ const Home = () => {
         />
       </div>
 
-      <AnimatePresence>
-        {loading && (
-          <>
-            <motion.div
-              initial={{ x: 0 }}
-              animate={{ x: "-100%" }}
-              exit={{ x: "-100%" }}
-              transition={{ duration: 0.8 }}
-              className="fixed top-0 left-0 z-[9999] h-screen w-1/2 bg-white/10 backdrop-blur-xl"
-            />
-
-            <motion.div
-              initial={{ x: 0 }}
-              animate={{ x: "100%" }}
-              exit={{ x: "100%" }}
-              transition={{ duration: 0.8 }}
-              className="fixed top-0 right-0 z-[9999] h-screen w-1/2 bg-white/10 backdrop-blur-xl"
-            />
-          </>
-        )}
-      </AnimatePresence>
       <Hero />
       <CategorySection />
       <RevealSection id="about-section" direction="left">

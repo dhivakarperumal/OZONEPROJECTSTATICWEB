@@ -353,7 +353,7 @@ const HomeProducts = () => {
                             >
                               <img
                                 src={img}
-                                alt=""
+                                alt={`${selectedProduct.name} thumbnail ${index + 1}`}
                                 className="w-full h-full object-cover"
                               />
                             </button>

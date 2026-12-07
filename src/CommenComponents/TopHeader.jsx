@@ -75,22 +75,27 @@ const TopHeader = () => {
                                 icon: FaFacebookF,
                                 href: "#",
                                 hover: "hover:bg-blue-600",
+                                target: "_blank",
                             },
                             {
                                 icon: FaInstagram,
                                 href: "https://www.instagram.com/ozone_enterprises_?igsh=MTNydnc0MWd1YnJiZA==",
                                 hover:
                                     "hover:bg-gradient-to-br hover:from-pink-500 hover:to-orange-500",
-                            },
+                                target: "_blank",    
+                            }, 
                             {
                                 icon: FaYoutube,
                                 href: "#",
                                 hover: "hover:bg-red-600",
+                                target: "_blank",
                             },
                         ].map((item, index) => (
                             <motion.a
                                 key={index}
                                 href={item.href}
+                                target={item.target || "_self"}
+                                rel={item.target === "_blank" ? "noopener noreferrer" : undefined}
                                 whileHover={{ scale: 1.12, y: -2, rotate: 6 }}
                                 whileTap={{ scale: 0.95 }}
                                 className={`w-8 h-8 rounded-full bg-white/10 border border-white/20 flex items-center justify-center transition-all duration-300 ${item.hover}`}
