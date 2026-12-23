@@ -472,8 +472,8 @@ const ContactUs = () => {
                   <span className="text-[#081A59] font-bold text-xs tracking-[0.2em] uppercase">Find Us</span>
                   <div className="flex-1 h-px bg-[#081A59]/30 max-w-[60px]" />
                 </div>
-                <h2 className="text-3xl sm:text-4xl font-black text-[#081A59] mb-4 leading-tight">
-                  We Provide Services Across
+                <h2 className="text-3xl sm:text-3xl font-black text-[#081A59] mb-4 leading-tight">
+                  We Provide Sales & Services Across
                   <br />
                   <span className="text-[#0c5940]">Tamil Nadu</span>
                 </h2>

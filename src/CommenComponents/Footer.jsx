@@ -143,7 +143,7 @@ const Footer = () => {
           {/* Service Areas */}
           <div className="lg:col-span-1">
             <h4 className="text-[13px] font-bold mb-4 tracking-wider uppercase">
-              SERVICE AREAS
+             SALES & SERVICE AREAS
             </h4>
 
             <ul className="space-y-2.5 text-[13px] text-gray-400">

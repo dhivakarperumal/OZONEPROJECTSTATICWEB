@@ -10,12 +10,12 @@ const categories = [
     },
     {
         name: "Mosquito Net Windows",
-        image: "/Images/cat1mosquitowindow.jpg",
+        image: "/Images/Classic Openable Mosquito Window.png",
         filter: "Mosquito Nets",
     },
     {
         name: "Mosquito Net Doors",
-        image: "/Images/cat2mosquitodoors.webp",
+        image: "/Images/ACE Openable Mosquito Window1.png",
         filter: "Mosquito Doors",
     },
     {

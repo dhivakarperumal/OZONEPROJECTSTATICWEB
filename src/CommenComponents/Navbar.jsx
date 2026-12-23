@@ -211,17 +211,17 @@ const Navbar = () => {
           </Link>
 
           <div className="flex flex-col gap-2">
-            <a href="tel:+918950678907" className="flex items-center gap-2 text-white/60 text-xs hover:text-white transition">
-              <Phone size={13} /> +91 89506 78907
+            <a href="tel:+9195006 30922" className="flex items-center gap-2 text-white/60 text-xs hover:text-white transition">
+              <Phone size={13} /> +91 95006 30922
             </a>
-            <a href="mailto:support@ozone.com" className="flex items-center gap-2 text-white/60 text-xs hover:text-white transition">
-              <Mail size={13} /> support@ozone.com
+            <a href="mailto:ozoneenterprises0625@gmail.com" className="flex items-center gap-2 text-white/60 text-xs hover:text-white transition">
+              <Mail size={13} /> ozoneenterprises0625@gmail.com
             </a>
           </div>
 
           <div className="flex gap-3">
             {[
-              { icon: FaInstagram, href: "#", color: "hover:bg-pink-500" },
+              { icon: FaInstagram, href: "https://www.instagram.com/ozone_enterprises_?igsh=MTNydnc0MWd1YnJiZA%3D%3D", color: "hover:bg-pink-500" },
               { icon: FaFacebookF, href: "#", color: "hover:bg-blue-600" },
               { icon: FaYoutube,   href: "#", color: "hover:bg-red-600"  },
             ].map((s, i) => (

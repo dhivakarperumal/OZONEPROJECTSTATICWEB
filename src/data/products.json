@@ -152,7 +152,7 @@
       3,
       4
     ],
-    "image": ["/Images/Classic Openable Mosquito Window.jpg","/Images/Classic Openable Mosquito Window1.jpg"]
+    "image": ["/Images/Classic Openable Mosquito Window.png","/Images/Classic Openable Mosquito Window.png"]
   },
   {
     "id": 3,
@@ -230,7 +230,7 @@
       2,
       4
     ],
-    "image": ["/Images/Classic Fixed Mosquito Window.jpg","/Images/Classic Fixed Mosquito Window1.jpg"]
+    "image": ["/Images/UPVC Sliding Window with Mosquito Mesh.jpg","/Images/UPVC Sliding Window with Mosquito Mesh.jpg"]
   },
   {
     "id": 4,
@@ -314,88 +314,7 @@
     ],
     "image": ["/Images/ACE Openable Mosquito Window1.png","/Images/ACE Openable Mosquito Window1.png"]
   },
-  {
-    "id": 5,
-    "slug": "rollup-mosquito-screen",
-    "name": "Roll-Up & Shutter Mosquito Net",
-    "category": "Mosquito Nets",
-    "shortDescription": "Retractable roll-up mosquito screen with premium fiberglass mesh.",
-    "description": "Roll-Up Mosquito Screen is an advanced retractable insect protection system suitable for windows. The spring-loaded roller mechanism allows the mesh to retract smoothly into its housing when not in use, providing a clean appearance while ensuring maximum ventilation and protection.",
-    "features": [
-      "Retractable Roller System",
-      "Premium Fiberglass Mesh",
-      "Smooth Spring Mechanism",
-      "Compact Cassette",
-      "Silent Operation",
-      "Weather Resistant",
-      "Low Maintenance",
-      "Easy Cleaning"
-    ],
-    "specification": {
-      "ProductType": "Roll-Up Screen",
-      "MeshMaterial": "Fiberglass",
-      "FrameMaterial": "Aluminium",
-      "Cassette": "Powder Coated Aluminium",
-      "Operation": "Spring Loaded",
-      "OpeningType": "Vertical Roll-Up",
-      "UVResistance": "Yes",
-      "DustResistance": "High",
-      "SuitableFor": "Windows",
-      "Warranty": "5 Years"
-    },
-    "applications": [
-      "Residential Homes",
-      "Luxury Villas",
-      "Apartments",
-      "Hotels",
-      "Hospitals",
-      "Commercial Buildings"
-    ],
-    "advantages": [
-      "Invisible When Retracted",
-      "Excellent Air Circulation",
-      "Premium Appearance",
-      "Long Lasting Mechanism",
-      "Easy Operation",
-      "Modern Design"
-    ],
-    "availableColors": [
-      "White",
-      "Black",
-      "Brown",
-      "Grey",
-      "Wood Finish"
-    ],
-    "sizes": "Custom Sizes Available",
-    "warranty": "5 Years",
-    "coverImage": "/Products/mosquito/rollup-screen/cover.jpg",
-    "gallery": [
-      "/Products/mosquito/rollup-screen/1.jpg",
-      "/Products/mosquito/rollup-screen/2.jpg",
-      "/Products/mosquito/rollup-screen/3.jpg",
-      "/Products/mosquito/rollup-screen/4.jpg",
-      "/Products/mosquito/rollup-screen/5.jpg"
-    ],
-    "badge": "Trending",
-    "badgeColor": "bg-emerald-700",
-    "seo": {
-      "title": "Roll-Up Mosquito Screen | Retractable Window Mesh",
-      "description": "Premium retractable roll-up mosquito screen with fiberglass mesh and aluminium cassette.",
-      "keywords": [
-        "Roll Up Mosquito Screen",
-        "Retractable Mosquito Net",
-        "Window Screen",
-        "Fiberglass Mesh",
-        "Mosquito Protection"
-      ]
-    },
-    "relatedProducts": [
-      1,
-      2,
-      4
-    ],
-    "image": ["/Images/Roll-Up Mosquito Screen1.png","/Images/Roll-Up Mosquito Screen1.png"]
-  },
+  
   
   {
     "id": 7,
@@ -792,7 +711,176 @@
     ],
     "image": ["/Images/Pleated Mosquito Mesh (Double).png","/Images/Pleated Mosquito Mesh (Double).png"]
   },
+
+
   {
+    "id": 15,
+    "slug": "sliding-mosquito-screen",
+    "name": "Sliding Mosquito Net",
+    "category": "Mosquito Nets",
+    "shortDescription": "Heavy-duty sliding mosquito screen with premium stainless steel mesh for windows and balconies.",
+    "description": "Sliding Mosquito Screen is designed for modern sliding windows and balcony openings. Built with premium aluminium profiles and stainless steel mesh, it offers smooth sliding performance, maximum ventilation and long-lasting insect protection.",
+    "features": [
+      "Smooth Sliding Rollers",
+      "304 Stainless Steel Mesh",
+      "Heavy Duty Aluminium Frame",
+      "Silent Operation",
+      "Corrosion Resistant",
+      "Weather Proof",
+      "Elegant Finish",
+      "Low Maintenance"
+    ],
+    "specification": {
+      "ProductType": "Sliding Mosquito Screen",
+      "MeshMaterial": "304 Stainless Steel",
+      "FrameMaterial": "Powder Coated Aluminium",
+      "Operation": "Horizontal Sliding",
+      "TrackType": "Double Track",
+      "SuitableFor": "Windows & Balconies",
+      "Finish": "Powder Coated",
+      "UVResistance": "Yes",
+      "WeatherResistance": "Excellent",
+      "Warranty": "5 Years"
+    },
+    "applications": [
+      "Sliding Windows",
+      "Balcony Openings",
+      "Apartments",
+      "Luxury Villas",
+      "Commercial Buildings"
+    ],
+    "advantages": [
+      "Smooth Sliding",
+      "Excellent Airflow",
+      "Long Lasting",
+      "Premium Appearance",
+      "Easy Cleaning"
+    ],
+    "availableColors": [
+      "White",
+      "Black",
+      "Grey",
+      "Brown",
+      "Champagne"
+    ],
+    "sizes": "Custom Size Available",
+    "warranty": "5 Years",
+    "coverImage": "/Products/mosquito/sliding-screen/cover.jpg",
+    "gallery": [
+      "/Products/mosquito/sliding-screen/1.jpg",
+      "/Products/mosquito/sliding-screen/2.jpg",
+      "/Products/mosquito/sliding-screen/3.jpg",
+      "/Products/mosquito/sliding-screen/4.jpg",
+      "/Products/mosquito/sliding-screen/5.jpg"
+    ],
+    "badge": "Professional",
+    "badgeColor": "bg-slate-700",
+    "seo": {
+      "title": "Sliding Mosquito Screen",
+      "description": "Premium aluminium sliding mosquito screen with stainless steel mesh.",
+      "keywords": [
+        "Sliding Screen",
+        "Mosquito Screen",
+        "Balcony Screen",
+        "Window Mesh"
+      ]
+    },
+    "relatedProducts": [
+      7,
+      8,
+      12
+    ],
+    "image": ["/Images/UPVC Sliding Window with Mosquito Mesh.png", "/Images/UPVC Sliding Window with Mosquito Mesh.png"]
+  },
+      {
+    "id": 27,
+    "slug": "wicket-window-openable-door",
+    "name": "Wicket Window Openable Door",
+    "category": "Mosquito Doors",
+    "shortDescription": "Premium openable mosquito door with an integrated wicket window for convenient access and ventilation.",
+    "description": "Wicket Window Openable Door combines a full-size openable mosquito door with an integrated wicket window. It is designed for convenient ventilation, easy access and reliable insect protection, using a durable aluminium frame and premium mesh.",
+    "features": [
+      "Integrated Wicket Window",
+      "Openable Door Design",
+      "Premium Aluminium Frame",
+      "Stainless Steel Mesh",
+      "Heavy Duty Hinges",
+      "Magnetic Lock",
+      "Smooth Operation",
+      "Powder Coated Finish"
+    ],
+    "specification": {
+      "ProductType": "Wicket Window Openable Door",
+      "FrameMaterial": "Premium Aluminium",
+      "MeshMaterial": "Stainless Steel Mesh",
+      "OpeningType": "Side Openable",
+      "WicketWindow": "Integrated Openable",
+      "LockSystem": "Magnetic Lock",
+      "Finish": "Powder Coated",
+      "AirFlow": "Excellent",
+      "WeatherResistance": "High",
+      "CorrosionResistance": "Excellent",
+      "SuitableFor": "Main Doors / Balcony Doors",
+      "Warranty": "5 Years"
+    },
+    "applications": [
+      "Main Doors",
+      "Balcony Doors",
+      "Kitchen Doors",
+      "Utility Doors",
+      "Residential Buildings",
+      "Commercial Buildings"
+    ],
+    "advantages": [
+      "Convenient Wicket Access",
+      "Excellent Ventilation",
+      "Strong Aluminium Construction",
+      "Premium Appearance",
+      "Easy Maintenance",
+      "Long Service Life"
+    ],
+    "availableColors": [
+      "White",
+      "Black",
+      "Grey",
+      "Brown",
+      "Wood Finish"
+    ],
+    "sizes": "Custom Size Available",
+    "warranty": "5 Years",
+    "coverImage": "/Products/mosquito/wicket-window-openable-door/cover.jpg",
+    "gallery": [
+      "/Products/mosquito/wicket-window-openable-door/1.jpg",
+      "/Products/mosquito/wicket-window-openable-door/2.jpg",
+      "/Products/mosquito/wicket-window-openable-door/3.jpg",
+      "/Products/mosquito/wicket-window-openable-door/4.jpg",
+      "/Products/mosquito/wicket-window-openable-door/5.jpg"
+    ],
+    "badge": "New",
+    "badgeColor": "bg-blue-700",
+    "seo": {
+      "title": "Wicket Window Openable Door | Premium Mosquito Door",
+      "description": "Premium aluminium openable mosquito door with an integrated wicket window.",
+      "keywords": [
+        "Wicket Window Door",
+        "Openable Mosquito Door",
+        "Wicket Door",
+        "Mosquito Door",
+        "Aluminium Door",
+        "SS Mesh Door"
+      ]
+    },
+    "relatedProducts": [
+      7,
+      8,
+      2
+    ],
+    "image": [
+      "/Images/Wicket Window Openable Door.png",
+      "/Images/Wicket Window Openable Door.png"
+    ]
+  },
+    {
     "id": 12,
     "slug": "honeycomb-pleated-mesh",
     "name": "Pleated Type Honeycomb",
@@ -1032,83 +1120,86 @@
     "image": ["/Images/Honeycomb Two-in-One Mosquito Mesh.jpeg","/Images/Honeycomb Two-in-One Mosquito Mesh.jpeg"]
   },
   {
-    "id": 15,
-    "slug": "sliding-mosquito-screen",
-    "name": "Sliding Mosquito Net",
+    "id": 5,
+    "slug": "rollup-mosquito-screen",
+    "name": "Roll-Up & Shutter Mosquito Net",
     "category": "Mosquito Nets",
-    "shortDescription": "Heavy-duty sliding mosquito screen with premium stainless steel mesh for windows and balconies.",
-    "description": "Sliding Mosquito Screen is designed for modern sliding windows and balcony openings. Built with premium aluminium profiles and stainless steel mesh, it offers smooth sliding performance, maximum ventilation and long-lasting insect protection.",
+    "shortDescription": "Retractable roll-up mosquito screen with premium fiberglass mesh.",
+    "description": "Roll-Up Mosquito Screen is an advanced retractable insect protection system suitable for windows. The spring-loaded roller mechanism allows the mesh to retract smoothly into its housing when not in use, providing a clean appearance while ensuring maximum ventilation and protection.",
     "features": [
-      "Smooth Sliding Rollers",
-      "304 Stainless Steel Mesh",
-      "Heavy Duty Aluminium Frame",
+      "Retractable Roller System",
+      "Premium Fiberglass Mesh",
+      "Smooth Spring Mechanism",
+      "Compact Cassette",
       "Silent Operation",
-      "Corrosion Resistant",
-      "Weather Proof",
-      "Elegant Finish",
-      "Low Maintenance"
+      "Weather Resistant",
+      "Low Maintenance",
+      "Easy Cleaning"
     ],
     "specification": {
-      "ProductType": "Sliding Mosquito Screen",
-      "MeshMaterial": "304 Stainless Steel",
-      "FrameMaterial": "Powder Coated Aluminium",
-      "Operation": "Horizontal Sliding",
-      "TrackType": "Double Track",
-      "SuitableFor": "Windows & Balconies",
-      "Finish": "Powder Coated",
+      "ProductType": "Roll-Up Screen",
+      "MeshMaterial": "Fiberglass",
+      "FrameMaterial": "Aluminium",
+      "Cassette": "Powder Coated Aluminium",
+      "Operation": "Spring Loaded",
+      "OpeningType": "Vertical Roll-Up",
       "UVResistance": "Yes",
-      "WeatherResistance": "Excellent",
+      "DustResistance": "High",
+      "SuitableFor": "Windows",
       "Warranty": "5 Years"
     },
     "applications": [
-      "Sliding Windows",
-      "Balcony Openings",
-      "Apartments",
+      "Residential Homes",
       "Luxury Villas",
+      "Apartments",
+      "Hotels",
+      "Hospitals",
       "Commercial Buildings"
     ],
     "advantages": [
-      "Smooth Sliding",
-      "Excellent Airflow",
-      "Long Lasting",
+      "Invisible When Retracted",
+      "Excellent Air Circulation",
       "Premium Appearance",
-      "Easy Cleaning"
+      "Long Lasting Mechanism",
+      "Easy Operation",
+      "Modern Design"
     ],
     "availableColors": [
       "White",
       "Black",
-      "Grey",
       "Brown",
-      "Champagne"
+      "Grey",
+      "Wood Finish"
     ],
-    "sizes": "Custom Size Available",
+    "sizes": "Custom Sizes Available",
     "warranty": "5 Years",
-    "coverImage": "/Products/mosquito/sliding-screen/cover.jpg",
+    "coverImage": "/Products/mosquito/rollup-screen/cover.jpg",
     "gallery": [
-      "/Products/mosquito/sliding-screen/1.jpg",
-      "/Products/mosquito/sliding-screen/2.jpg",
-      "/Products/mosquito/sliding-screen/3.jpg",
-      "/Products/mosquito/sliding-screen/4.jpg",
-      "/Products/mosquito/sliding-screen/5.jpg"
+      "/Products/mosquito/rollup-screen/1.jpg",
+      "/Products/mosquito/rollup-screen/2.jpg",
+      "/Products/mosquito/rollup-screen/3.jpg",
+      "/Products/mosquito/rollup-screen/4.jpg",
+      "/Products/mosquito/rollup-screen/5.jpg"
     ],
-    "badge": "Professional",
-    "badgeColor": "bg-slate-700",
+    "badge": "Trending",
+    "badgeColor": "bg-emerald-700",
     "seo": {
-      "title": "Sliding Mosquito Screen",
-      "description": "Premium aluminium sliding mosquito screen with stainless steel mesh.",
+      "title": "Roll-Up Mosquito Screen | Retractable Window Mesh",
+      "description": "Premium retractable roll-up mosquito screen with fiberglass mesh and aluminium cassette.",
       "keywords": [
-        "Sliding Screen",
-        "Mosquito Screen",
-        "Balcony Screen",
-        "Window Mesh"
+        "Roll Up Mosquito Screen",
+        "Retractable Mosquito Net",
+        "Window Screen",
+        "Fiberglass Mesh",
+        "Mosquito Protection"
       ]
     },
     "relatedProducts": [
-      7,
-      8,
-      12
+      1,
+      2,
+      4
     ],
-    "image": ["/Images/Sliding Mosquito Screen2.png", "/Images/Sliding Mosquito Screen2.png"]
+    "image": ["/Images/Roll-Up Mosquito Screen1.png","/Images/Roll-Up Mosquito Screen1.png"]
   },
   {
     "id": 16,
@@ -1825,7 +1916,7 @@
       23,
       26
     ],
-    "image": ["/Images/UPVC Sliding Window with Mosquito Mesh.jpg", "/Images/UPVC Sliding Window with Mosquito Mesh1.jpg"]
+    "image": ["/Images/UPVC Sliding.png", "/Images/UPVC Sliding.png"]
   },
   {
     "id": 26,
